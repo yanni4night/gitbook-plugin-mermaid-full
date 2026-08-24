@@ -15,6 +15,17 @@ Mermaid plugin for gitbook.
 
 ```
 
+## Usage
+
+Use `graph` (not `mermaid` or `{% mermaid %}`) as the code block language:
+
+```graph
+graph TD;
+    A-->B;
+```
+
+This will render the diagram in GitBook.
+
 [npm-url]: https://npmjs.org/package/gitbook-plugin-mermaid-full
 [downloads-image]: http://img.shields.io/npm/dm/gitbook-plugin-mermaid-full.svg
 [npm-image]: http://img.shields.io/npm/v/gitbook-plugin-mermaid-full.svg
